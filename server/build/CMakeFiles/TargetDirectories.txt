@@ -1,0 +1,3 @@
+/home/anhtonton/server/build/CMakeFiles/edit_cache.dir
+/home/anhtonton/server/build/CMakeFiles/rebuild_cache.dir
+/home/anhtonton/server/build/CMakeFiles/FileShareServer.dir

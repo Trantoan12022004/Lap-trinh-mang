@@ -1,0 +1,24 @@
+{
+  "database": {
+    "dbname": "fileshare",
+    "user": "anhtonton",
+    "password": "120204",
+    "host": "127.0.0.1",
+    "port": 5432
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8080,
+    "max_connections": 100,
+    "buffer_size": 65536
+  },
+  "file_storage": {
+    "base_path": "/home/anhtonton/server/storage",
+    "chunk_size": 1048576,
+    "max_file_size": 10737418240
+  },
+  "security": {
+    "session_timeout_minutes": 60,
+    "jwt_secret": "your-secret-key-change-this-in-production"
+  }
+}
